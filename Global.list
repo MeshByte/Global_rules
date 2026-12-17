@@ -28013,3 +28013,4 @@ IP-CIDR6,2a0a:f280::/32,no-resolve
 
 # DOMAIN
 DOMAIN,ezone.de5.net
+IP-CIDR,198.44.112.196/32,no-resolve
